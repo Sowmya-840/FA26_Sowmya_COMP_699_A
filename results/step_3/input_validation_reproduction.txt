@@ -1,0 +1,29 @@
+Python 3.13.5
+Verified Git blob hashes:
+validate_ecg_inputs.py 1a4fcd1f0c78614e2a5caa168697d148b2ab0a57
+test_validate_ecg_inputs.py 85fafeaee99e48d183535c52cee5991c0952e43c
+
+test_counts (test_validate_ecg_inputs.InputTests.test_counts) ... ok
+test_missing_terminator (test_validate_ecg_inputs.InputTests.test_missing_terminator) ... ok
+test_outside_signal (test_validate_ecg_inputs.InputTests.test_outside_signal) ... ok
+test_signal_validation (test_validate_ecg_inputs.InputTests.test_signal_validation) ... ok
+test_truncated_aux (test_validate_ecg_inputs.InputTests.test_truncated_aux) ... ok
+test_truncated_skip (test_validate_ecg_inputs.InputTests.test_truncated_skip) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+
+Record validation output:
+record_id,n_annotations,v_annotations,signal_checksum
+203,2529,444,pass
+208,1586,992,pass
+
+SHA-256 of supplied inputs:
+25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5  203.hea
+5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0  203.dat
+2573f948e54a538983a44bf946e3e61cdda60e898b4c65ca8559b57c4877c706  203.atr
+5a27efda1bea972440a0b5f40a1c322898693e9602d5ce4722fe750b7dea46e9  208.hea
+22873623623c44ee413a5b60cacb15d4af2723734836fb3ae45d9ff96bdb36e7  208.dat
+33878519ee34d00cb233fdb15b11c2b8da0b0aea2e643d31b07105cc3392edf4  208.atr
