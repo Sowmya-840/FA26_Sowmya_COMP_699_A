@@ -95,3 +95,7 @@ Run `python src/run_week3_evidence.py` from the repository root to recreate the 
 
 - [Preliminary evidence report](docs/step_2/week_3/preliminary_evidence.pdf)
 - [Editable report](docs/step_2/week_3/preliminary_evidence.md)
+
+## Step 3 input validation reproduction
+
+The unchanged input validator and its six regression tests were independently executed using Python 3.13.5 after verifying source blob hashes. All six tests passed; records 203 and 208 reproduced the committed annotation counts and passed signal checks. See [validation review](docs/step_3/validation_reproduction_review.md) and [execution evidence](results/step_3/input_validation_reproduction.txt). Feature tests and expanded classifier execution remain pending.
