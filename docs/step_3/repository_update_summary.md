@@ -1,0 +1,7 @@
+# Repository Update Summary
+
+I updated my GitHub repository by developing an expanded evaluation design for ECG heartbeat classification using the MIT-BIH Arrhythmia Database. The proposed design retains the original training and evaluation partitions and introduces records 203 and 208 as additional evaluation inputs. The original 27-feature extraction protocol and Gaussian Naive Bayes and Random Forest classifier settings remain unchanged.
+
+I added dataset composition analysis to examine the distribution of normal and ventricular heartbeat annotations. The existing evaluation contains 867 retained ventricular beats, with 825 originating from record 200. The two additional recordings contain 1,436 ventricular annotations among 5,551 target annotations before feature exclusions. This provides an opportunity to evaluate performance across more varied recordings, although raw annotation counts and retained feature counts are not directly comparable.
+
+I added an input-validation script, six regression test methods, recorded validation evidence and reproducibility documentation. The README was updated with the input-check procedures and outstanding requirements. Independent confirmation of the recorded local execution, feature regression testing, acquisition of the original training recordings and expanded classifier evaluation remain pending. No new classifier predictions or performance measurements were produced.
