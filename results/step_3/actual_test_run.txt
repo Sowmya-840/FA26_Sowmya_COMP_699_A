@@ -1,0 +1,15 @@
+Python 3.13.5
+Validator blob: 1a4fcd1f0c78614e2a5caa168697d148b2ab0a57
+Test blob: 85fafeaee99e48d183535c52cee5991c0952e43c
+Command: python -m unittest discover -s . -p test_validate_ecg_inputs.py -v
+test_counts (test_validate_ecg_inputs.InputTests.test_counts) ... ok
+test_missing_terminator (test_validate_ecg_inputs.InputTests.test_missing_terminator) ... ok
+test_outside_signal (test_validate_ecg_inputs.InputTests.test_outside_signal) ... ok
+test_signal_validation (test_validate_ecg_inputs.InputTests.test_signal_validation) ... ok
+test_truncated_aux (test_validate_ecg_inputs.InputTests.test_truncated_aux) ... ok
+test_truncated_skip (test_validate_ecg_inputs.InputTests.test_truncated_skip) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
