@@ -1,0 +1,22 @@
+Command: python -m unittest discover -s src -p 'test*.py' -v
+ECG feature tests: 6 passed
+Step 3 analysis tests: 4 passed
+ECG input validation tests: 6 passed
+Ran 16 tests in 0.006s
+OK
+
+Command: python src/validate_ecg_inputs.py /mnt/data 203 208
+record_id,n_annotations,v_annotations,signal_checksum
+203,2529,444,pass
+208,1586,992,pass
+
+Command: python src/run_week3_evidence.py
+Checked 7371 unique evaluation beats and reconciled three confusion matrices.
+
+Independent analysis of saved predictions using step3_analysis.analyze:
+model,tn,fp,fn,tp,macro_f1,accuracy
+majority,6504,0,867,0,0.46875675675675677,0.8823768823768824
+gaussian_nb,6388,116,465,402,0.7685038118711129,0.9211775878442545
+random_forest,5708,796,12,855,0.8065054643218045,0.8903812237145571
+
+No classifier retraining or new predictions were performed. Signal checksums are internal consistency checks, not independent provider authentication.
