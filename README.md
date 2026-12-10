@@ -96,8 +96,8 @@ Run `python src/run_week3_evidence.py` from the repository root to recreate the 
 - [Preliminary evidence report](docs/step_2/week_3/preliminary_evidence.pdf)
 - [Editable report](docs/step_2/week_3/preliminary_evidence.md)
 
-## Step 3 input validation reproduction
+## Final evidence and execution status
 
-The unchanged input validator and its six regression tests were independently executed using Python 3.13.5 after verifying source blob hashes. All six tests passed; records 203 and 208 reproduced the committed annotation counts and passed signal checks. See [validation review](docs/step_3/validation_reproduction_review.md) and [execution evidence](results/step_3/input_validation_reproduction.txt). Feature tests and expanded classifier execution remain pending.
+The supplied repository archive passed all 16 offline regression tests. All five supplied ECG records (106, 108, 119, 203, 208) passed internal signal and annotation validation. Nine training-file fingerprints matched the recorded hashes. Independent recomputation of the 7,371 saved baseline predictions reproduced the three confusion matrices and summary metrics.
 
-Repeat verification evidence: [regression test log](results/step_3/actual_test_run.txt) and [record validation results](results/step_3/actual_record_validation.csv). The recorded repeat checks cover six regression tests and recordings 203 and 208. Training-record acquisition (106, 108 and 119) remains blocked by hostname resolution; provider checksum verification, feature regression testing and expanded classifier evaluation remain pending. See the [validation review](docs/step_3/validation_reproduction_review.md) for details. No classifier settings or baseline results were changed.
+See [final evidence review](docs/step_3/final_evidence_review.md) for commands, results, research interpretation and limitations. The training records are available, but installation of the pinned WFDB dependency failed in the audit environment. New feature extraction, retraining and expanded evaluation were not performed. The original baseline results remain unchanged; full baseline reproduction also requires records 100, 105 and 200. Expanded metrics are unavailable.
